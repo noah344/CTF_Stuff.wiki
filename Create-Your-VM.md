@@ -44,4 +44,23 @@ Once Virtualization is enabled, we can finally get virtualbox installed:
 
 ![image](https://github.com/noah344/CTF_Stuff/assets/17501232/c91d25b7-2d5d-4417-8495-117663a34284)
 
-3. 
+3. Go through the installer, you'll be kicked off your internet for a moment as it configures the virtual network interface.
+
+4. Once it's all installed, your ready to make your first VM!
+
+### Creating Your VM
+The obvious first choice of VM when doing a CTF is Kali Linux.  Kali is well known as the most popular hacking/penetration testing distribution of Linux and it comes preloaded with a massive amount of different tools for you to use.
+
+You can download a Kali Linux VM here:  https://www.kali.org/get-kali/#kali-virtual-machines
+
+Make sure you grab the one appropriate for the hypervisor you are using.
+
+Now open up virtualbox, you should be shown a screen similar to the below screenshot:
+![image](https://github.com/noah344/CTF_Stuff/assets/17501232/fa9b5db8-c1e8-4bcb-9955-38dbeb1ed878)
+
+Once downloaded, click on the green "Add" button in the top right, and navigate to the VM file you just downloaded.
+
+The Kali Linux VM should pop up immediately on the left side as shown below:
+![image](https://github.com/noah344/CTF_Stuff/assets/17501232/1c098e4b-3688-4bf1-91bd-429846d0e5a3)
+
+You can edit the settings to give the VM more CPU power or more RAM, but I'm not going to get into that here.  Just double click the VM to power it up
