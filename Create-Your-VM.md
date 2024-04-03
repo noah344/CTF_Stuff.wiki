@@ -63,4 +63,4 @@ Once downloaded, click on the green "Add" button in the top right, and navigate 
 The Kali Linux VM should pop up immediately on the left side as shown below:
 ![image](https://github.com/noah344/CTF_Stuff/assets/17501232/1c098e4b-3688-4bf1-91bd-429846d0e5a3)
 
-You can edit the settings to give the VM more CPU power or more RAM, but I'm not going to get into that here.  Just double click the VM to power it up
+You can edit the settings to give the VM more CPU power or more RAM, but I'm not going to get into that here.  Just double click the VM to power it up and your all set!
